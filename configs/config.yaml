@@ -1,0 +1,15 @@
+defaults:
+  - _self_
+  - model: lgbm
+  - features: baseline
+
+raw_path: "data/raw"
+processed_path: "data/processed"
+
+seed: 42
+target_col: "target" 
+
+hydra:
+  run:
+    dir: .
+  output_subdir: null
